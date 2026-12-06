@@ -49,8 +49,8 @@
     "bcryptjs": "^3.0.3",
     "emailjs": "^5.0.2",
     "lucide-react": "^1.24.0",
-    "next": "^16.2.10",
-    "next-auth": "^4.24.14",
+    "next": "^16.5.0",
+    "next-auth": "^4.24.15",
     "prisma": "^7.8.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
@@ -65,10 +65,10 @@
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "eslint": "^9.39.5",
-    "eslint-config-next": "^16.2.10",
+    "eslint-config-next": "^16.5.0",
     "markdownlint-cli2": "^0.23.0",
     "picomatch": "^4.0.5",
-    "postcss": "8.5.19",
+    "postcss": "8.5.23",
     "prettier": "^3.9.5",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.23.1",
@@ -77,7 +77,7 @@
   },
   "overrides": {
     "uuid": "11.1.1",
-    "postcss": "8.5.19",
+    "postcss": "8.5.23",
     "@hono/node-server": "1.19.13"
   }
 }
