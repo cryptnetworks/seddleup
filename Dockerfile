@@ -36,7 +36,9 @@ ENV DATABASE_URL=file:/app/data/seddleup.db
 ENV NEXT_TELEMETRY_DISABLED=1
 ENV NPM_CONFIG_UPDATE_NOTIFIER=false
 
-RUN apk add --no-cache openssl \
+# Refresh the affected Alpine runtime packages while the base image lags.
+RUN apk upgrade --no-cache busybox busybox-binsh ssl_client musl musl-utils zlib \
+  && apk add --no-cache openssl \
   && addgroup -S nodejs \
   && adduser -S nextjs -G nodejs
 
